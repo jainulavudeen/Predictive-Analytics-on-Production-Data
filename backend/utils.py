@@ -91,8 +91,8 @@ def train_arima_model(filepath):
     df = process_csv(filepath)
     
     # Validate minimum length
-    if len(df) < 30:
-        raise ValueError("Time series is too short (<30 points)")
+if len(df) < 14:
+        raise ValueError("Time series is too short (<14 points)")
     
     # Prepare data
     ts = df['output'].values
